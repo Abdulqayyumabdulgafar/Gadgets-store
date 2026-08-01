@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Naija Gadgets Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="logo">
+            <a href="index.html">Naija<span>Gadgets</span></a>
+        </div>
+
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="index.html#phones">Products</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+
+        <div class="search-bar">
+            <input type="text" placeholder="Search for phones, laptops, routers...">
+            <button type="button">Search</button>
+        </div>
+
+        <div class="cart-icon">
+            <a href="index.html#cart" id="cart-toggle">
+                🛒 <span id="cart-count">0</span>
+            </a>
+        </div>
+
+        <button class="hamburger" id="hamburger-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+    </header>
+
+    <main>
+        <main>
+
+            <section class="about-hero">
+                <h1>Get In Touch</h1>
+                <p>Questions about an order, a product, or just want to say hi? We're here.</p>
+            </section>
+
+            <section class="contact-section">
+
+                <div class="contact-info">
+                    <h2>Contact Information</h2>
+
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div>
+                            <h4>Address</h4>
+                            <p>8 Adetula Street, Mushin, Lagos, Nigeria</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>+234 800 123 4567</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <span class="contact-icon">📧</span>
+                        <div>
+                            <h4>Email</h4>
+                            <p>sales@naijagadgets.ng</p>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <span class="contact-icon">🕒</span>
+                        <div>
+                            <h4>Business Hours</h4>
+                            <p>Mon – Sat: 8:00 AM – 7:00 PM<br>Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper">
+                    <h2>Send Us a Message</h2>
+                    <form id="contact-form">
+                        <label>Full Name
+                            <input type="text" id="contact-name" required>
+                        </label>
+
+                        <label>Email Address
+                            <input type="email" id="contact-email" required>
+                        </label>
+
+                        <label>Subject
+                            <select id="contact-subject" required>
+                                <option value="">Select a subject</option>
+                                <option>Order Inquiry</option>
+                                <option>Product Question</option>
+                                <option>Warranty / Returns</option>
+                                <option>Other</option>
+                            </select>
+                        </label>
+
+                        <label>Message
+                            <textarea id="contact-message" rows="5" required></textarea>
+                        </label>
+
+                        <button type="submit" class="place-order-btn">Send Message</button>
+                    </form>
+                </div>
+
+            </section>
+
+        </main>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-trust">
+            <div class="trust-badge">✅ Pay on Delivery</div>
+            <div class="trust-badge">🛡️ 7-Day Warranty</div>
+            <div class="trust-badge">🚚 Nationwide Delivery</div>
+            <div class="trust-badge">📞 24/7 Support</div>
+        </div>
+
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>Naija<span>Gadgets</span></h3>
+                <p>Your trusted source for original phones, laptops, iPads & routers ....nationwide.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="index.html#phones">Phones</a></li>
+                    <li><a href="index.html#laptops">Laptops</a></li>
+                    <li><a href="index.html#ipads">iPads</a></li>
+                    <li><a href="index.html#routers">Routers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <p>📍 Lagos, Nigeria</p>
+                <p>📧 sales@naijagadgets.ng</p>
+                <p>📞 +234 916 060 1724</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Follow Us</h4>
+                <div class="footer-socials">
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Naija Gadgets Store. All rights reserved.</p>
+        </div>
+
+    </footer>
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naija Gadgets Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="site-header">
+        <div class="logo">
+            <a href="#">Naija <span>Gadgets</span></a>
+        </div>
+
+        <nav class="main-nav">
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Products</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="hamburger" id="hamburger-btn">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <div class="search-bar">
+            <input type="text" placeholder="Search...">
+            <button type="submit">Search</button>
+        </div>
+
+        <div class="cart-icon">
+            <a href="#cart" id="cart-toggle">
+                🛒<span id="cart-count">0</span>
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero">
+            <div class="slider" id="hero-slider">
+
+                <div class="slide active">
+                    <img src="images/icons/hero-phone.svg" alt="Latest phones">
+                    <div class="slide-caption">
+                        <h1>Power Up With the Latest Tech</h1>
+                        <p>Original phones, nationwide delivery, pay on delivery available.</p>
+                        <a href="#phones" class="cta-button">Shop Phones</a>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="images/icons/hero-laptop.svg" alt="Laptops deal">
+                    <div class="slide-caption">
+                        <h1>Laptops for Work & Play</h1>
+                        <p>HP, Dell, Lenovo ....all original, all warranted.</p>
+                        <a href="#laptops" class="cta-button">Shop Laptops</a>
+                    </div>
+                </div>
+
+                <div class="slide">
+                    <img src="images/icons/hero-router.svg" alt="Routers deal">
+                    <div class="slide-caption">
+                        <h1>Stay Connected</h1>
+                        <p>Reliable routers for home and office.</p>
+                        <a href="#routers" class="cta-button">Shop Routers</a>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Prev/Next arrows -->
+            <button class="slider-btn prev" id="prev-slide">&#10094;</button>
+            <button class="slider-btn next" id="next-slide">&#10095;</button>
+
+            <!-- Dots for navigation -->
+            <div class="slider-dots" id="slider-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+            </div>
+        </section>
+
+        <div class="shop-layout">
+
+            <aside class="filters-sidebar" id="filters-sidebar">
+                <h3>Filters</h3>
+
+                <div class="filter-group">
+                    <h4>Category</h4>
+                    <label><input type="checkbox" class="filter-category" value="phones" checked> Phones</label>
+                    <label><input type="checkbox" class="filter-category" value="laptops" checked> Laptops</label>
+                    <label><input type="checkbox" class="filter-category" value="ipads" checked> iPads</label>
+                    <label><input type="checkbox" class="filter-category" value="routers" checked> Routers</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Price Range</h4>
+                    <label><input type="radio" name="price-range" class="filter-price" value="all" checked> All
+                        Prices</label>
+                    <label><input type="radio" name="price-range" class="filter-price" value="0-100000"> Under
+                        ₦100,000</label>
+                    <label><input type="radio" name="price-range" class="filter-price" value="100000-400000"> ₦100,000 –
+                        ₦400,000</label>
+                    <label><input type="radio" name="price-range" class="filter-price" value="400000-900000"> ₦400,000 –
+                        ₦900,000</label>
+                    <label><input type="radio" name="price-range" class="filter-price" value="900000-999999999"> Above
+                        ₦900,000</label>
+                </div>
+
+                <div class="filter-group">
+                    <h4>Brand</h4>
+                    <div id="brand-filters">
+                        <!-- Brand checkboxes generated automatically by JavaScript -->
+                    </div>
+                </div>
+
+                <button id="clear-filters" class="clear-filters-btn">Clear Filters</button>
+            </aside>
+
+            <div class="shop-main">
+                <section class="products" id="phones">
+                    <h2 class="section-title">Phones</h2>
+                    <div class="product-grid" id="phones-grid"></div>
+                </section>
+
+                <section class="products" id="laptops">
+                    <h2 class="section-title">Laptops</h2>
+                    <div class="product-grid" id="laptops-grid"></div>
+                </section>
+
+                <section class="products" id="ipads">
+                    <h2 class="section-title">iPads</h2>
+                    <div class="product-grid" id="ipads-grid"></div>
+                </section>
+
+                <section class="products" id="routers">
+                    <h2 class="section-title">Routers</h2>
+                    <div class="product-grid" id="routers-grid"></div>
+                </section>
+            </div>
+
+        </div>
+    </main>
+
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <aside class="cart-panel" id="cart-panel">
+        <div class="cart-header">
+            <h2>Your Cart</h2>
+            <button class="close-cart" id="close-cart">&times;</button>
+        </div>
+
+        <div class="cart-items" id="cart-items">
+            <!-- Cart items will be inserted here by JavaScript -->
+            <p class="empty-cart-msg" id="empty-cart-msg">Your cart is empty.</p>
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>Total:</span>
+                <span id="cart-total-amount">₦0</span>
+            </div>
+            <button class="checkout-btn" id="proceed-to-checkout">Proceed to Checkout</button>
+        </div>
+    </aside>
+    <div class="checkout-overlay" id="checkout-overlay"></div>
+
+    <div class="checkout-modal" id="checkout-modal">
+        <div class="checkout-header">
+            <h2>Checkout</h2>
+            <button class="close-checkout" id="close-checkout">&times;</button>
+        </div>
+
+        <div class="checkout-body">
+            <div class="checkout-form">
+                <h3>Delivery Details</h3>
+                <form id="checkout-form">
+                    <label>Full Name
+                        <input type="text" id="checkout-name" required>
+                    </label>
+
+                    <label>Phone Number
+                        <input type="tel" id="checkout-phone" required placeholder="080XXXXXXXX">
+                    </label>
+
+                    <label>Delivery Address
+                        <textarea id="checkout-address" required rows="3"></textarea>
+                    </label>
+
+                    <label>State
+                        <select id="checkout-state" required>
+                            <option value="">Select State</option>
+                            <option>Lagos</option>
+                            <option>Abuja (FCT)</option>
+                            <option>Ogun</option>
+                            <option>Rivers</option>
+                            <option>Oyo</option>
+                            <option>Kano</option>
+                            <option>Other</option>
+                        </select>
+                    </label>
+
+                    <label>Payment Method</label>
+                    <div class="payment-options">
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="delivery" checked>
+                            Pay on Delivery
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="transfer">
+                            Bank Transfer
+                        </label>
+                        <label class="payment-option">
+                            <input type="radio" name="payment" value="card">
+                            Card Payment
+                        </label>
+                    </div>
+
+                    <button type="submit" class="place-order-btn">Place Order</button>
+                </form>
+            </div>
+
+            <div class="order-summary">
+                <h3>Order Summary</h3>
+                <div id="checkout-items"></div>
+                <div class="summary-row">
+                    <span>Subtotal</span>
+                    <span id="checkout-subtotal">₦0</span>
+                </div>
+                <div class="summary-row">
+                    <span>Delivery Fee</span>
+                    <span id="checkout-delivery">₦2,500</span>
+                </div>
+                <div class="summary-row total-row">
+                    <span>Total</span>
+                    <span id="checkout-total">₦0</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Order confirmation -->
+    <div class="confirmation-overlay" id="confirmation-overlay">
+        <div class="confirmation-box">
+            <div class="confirmation-icon">✅</div>
+            <h2>Order Placed!</h2>
+            <p>Thank you, <span id="confirm-name"></span>! Your order <strong id="confirm-order-id"></strong> has been
+                received.</p>
+            <p class="confirmation-note">This is a demo store...no real payment was processed.</p>
+            <button id="close-confirmation" class="cta-button">Continue Shopping</button>
+        </div>
+    </div>
+    <footer class="site-footer">
+        <div class="footer-trust">
+            <div class="trust-badge">✅ Pay on Delivery</div>
+            <div class="trust-badge">🛡️ 7-Day Warranty</div>
+            <div class="trust-badge">🚚 Nationwide Delivery</div>
+            <div class="trust-badge">📞 24/7 Support</div>
+        </div>
+
+        <div class="footer-content">
+            <div class="footer-col">
+                <h3>Naija<span>Gadgets</span></h3>
+                <p>Your trusted source for original phones, laptops, iPads & routers ....nationwide.</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="index.html#phones">Phones</a></li>
+                    <li><a href="index.html#laptops">Laptops</a></li>
+                    <li><a href="index.html#ipads">iPads</a></li>
+                    <li><a href="index.html#routers">Routers</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Contact Us</h4>
+                <p>📍 Lagos, Nigeria</p>
+                <p>📧 sales@naijagadgets.ng</p>
+                <p>📞 +234 916 060 1724</p>
+            </div>
+
+            <div class="footer-col">
+                <h4>Follow Us</h4>
+                <div class="footer-socials">
+                    <a href="#">Instagram</a>
+                    <a href="#">Twitter</a>
+                    <a href="#">WhatsApp</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Naija Gadgets Store. All rights reserved.</p>
+        </div>
+
+    </footer>
+    <script src="script.js"></script>
+</body>
+
+</html>
